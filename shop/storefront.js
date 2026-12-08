@@ -6,14 +6,22 @@
     ":host{display:block;container-type:inline-size;font-family:inherit}",
     "*{box-sizing:border-box}",
     "[hidden]{display:none!important}",
-    ".sf{--a:#b4532a;--on-a:#fff;--r:14px;color:var(--fg);font-size:15px;line-height:1.35;text-align:left}",
+    ".sf{--a:#b4532a;--on-a:#fff;--r:14px;color:var(--fg);font-size:17px;line-height:1.35;text-align:left}",
     ".sf[data-theme=light]{--fg:#1d1a17;--mut:#6f6a64;--card:#fff;--line:rgba(0,0,0,.1)}",
     ".sf[data-theme=dark]{--fg:#f4f1ec;--mut:#aaa49c;--card:#1c1b1a;--line:rgba(255,255,255,.14)}",
     ".filters{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 18px}",
+    // Equal tabs across the full width. When the names cannot fit on one line, fitTabs
+    // switches to rows whose tabs stretch to fill each line.
+    ".filters[data-tabs=full]{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(max-content,1fr);gap:6px;overflow:hidden;padding:3px;margin:-3px -3px 15px}",
+    ".filters[data-tabs=rows]{gap:6px}",
+    ".filters[data-tabs=full] button,.filters[data-tabs=rows] button{flex:1 1 auto;white-space:nowrap;text-align:center;padding:.75em .8em}",
     ".filters button{font:inherit;font-size:.87em;line-height:1;padding:.6em 1.05em;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--fg);cursor:pointer}",
     ".filters button:hover{border-color:var(--a)}",
     ".filters button[aria-pressed=true]{background:var(--a);border-color:var(--a);color:var(--on-a)}",
-    ".filters button:focus-visible,.card:focus-visible{outline:2px solid var(--a);outline-offset:2px}",
+    // On phones the category buttons give way to one dropdown menu.
+    ".pick{display:none;width:100%;margin:0 0 16px;font:inherit;color:var(--fg);background-color:var(--card);border:1px solid var(--line);border-radius:calc(var(--r)*.6);padding:.7em 2.4em .7em .9em;appearance:none;cursor:pointer;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 1.25em) 50%,calc(100% - .9em) 50%;background-size:.35em .35em;background-repeat:no-repeat}",
+    "@media (max-width:640px){.pick{display:block}.filters{display:none!important}}",
+    ".pick:focus-visible,.filters button:focus-visible,.card:focus-visible{outline:2px solid var(--a);outline-offset:2px}",
     ".grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}",
     "@container (min-width:560px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}",
     "@container (min-width:860px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}",
@@ -105,6 +113,21 @@
     return best;
   }
 
+  function fitTabs(bar) {
+    var width = -1;
+    var fit = function () {
+      if (bar.clientWidth === width) return;
+      bar.setAttribute("data-tabs", "full");
+      width = bar.clientWidth;
+      if (bar.scrollWidth > bar.clientWidth + 1) {
+        bar.setAttribute("data-tabs", "rows");
+        width = bar.clientWidth;
+      }
+    };
+    if (typeof ResizeObserver === "function") new ResizeObserver(fit).observe(bar);
+    else fit();
+  }
+
   function shell(host, options) {
     var root = host.shadowRoot || host.attachShadow({ mode: "open" });
     while (root.firstChild) root.removeChild(root.firstChild);
@@ -117,6 +140,10 @@
     }
     var font = pageFont(host);
     if (font) wrap.style.fontFamily = font;
+    var size = Number(options.size);
+    if (options.size !== "" && options.size != null && isFinite(size)) {
+      wrap.style.fontSize = Math.max(12, Math.min(24, size)) + "px";
+    }
     var radius = Number(options.radius);
     if (options.radius !== "" && options.radius != null && isFinite(radius)) {
       wrap.style.setProperty("--r", Math.max(0, Math.min(28, radius)) + "px");
@@ -209,10 +236,14 @@
 
     if (categories.length > 1) {
       var bar = el("div", "filters");
+      bar.setAttribute("data-tabs", options.tabs === "full" ? "full" : "wrap");
       bar.setAttribute("role", "group");
       bar.setAttribute("aria-label", "Filter products by category");
+      var pick = el("select", "pick");
+      pick.setAttribute("aria-label", "Filter products by category");
       var buttons = [];
       var choose = function (name) {
+        pick.value = name;
         buttons.forEach(function (button) {
           button.node.setAttribute("aria-pressed", String(button.name === name));
         });
@@ -228,9 +259,17 @@
         });
         buttons.push({ node: button, name: name });
         bar.appendChild(button);
+        var option = el("option", "", name || "All");
+        option.value = name;
+        pick.appendChild(option);
+      });
+      pick.addEventListener("change", function () {
+        choose(pick.value);
       });
       choose("");
+      wrap.appendChild(pick);
       wrap.appendChild(bar);
+      if (options.tabs === "full") fitTabs(bar);
     }
     wrap.appendChild(grid);
   }
@@ -242,6 +281,8 @@
       accent: host.getAttribute("data-accent") || "",
       theme: host.getAttribute("data-theme") || "light",
       radius: host.getAttribute("data-radius"),
+      size: host.getAttribute("data-size"),
+      tabs: host.getAttribute("data-tabs") || "wrap",
     };
     var source = webUrl(host.getAttribute("data-products"));
     if (!source) {
