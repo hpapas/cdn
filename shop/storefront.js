@@ -242,7 +242,28 @@
       var pick = el("select", "pick");
       pick.setAttribute("aria-label", "Filter products by category");
       var buttons = [];
+      // A short category can make the whole page fit on a tall screen. The scrollbar then
+      // disappears and a centred page (Carrd) re-centres, so everything jumps. Keeping the
+      // storefront just tall enough for the page to stay scrollable holds it still.
+      var current = null;
+      var anchor = null;
+      var hold = function () {
+        var need = anchor && current !== "" ? window.innerHeight - anchor.top - anchor.below + 1 : 0;
+        wrap.style.minHeight = need > 0 ? need + "px" : "";
+      };
+      window.addEventListener("resize", hold);
       var choose = function (name) {
+        if (current === "" && name !== "" && wrap.isConnected) {
+          var page = document.documentElement;
+          var box = host.getBoundingClientRect();
+          var top = box.top + window.scrollY;
+          anchor =
+            page.scrollHeight > window.innerHeight
+              ? { top: top, below: page.scrollHeight - top - box.height }
+              : null;
+        }
+        current = name;
+        hold();
         pick.value = name;
         buttons.forEach(function (button) {
           button.node.setAttribute("aria-pressed", String(button.name === name));
