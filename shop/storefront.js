@@ -71,6 +71,33 @@
     return title;
   }
 
+  // Carrd sets its fonts on each text element, not on the page, so inheriting is not
+  // enough: use the font that most of the page's own text is written in.
+  function pageFont(host) {
+    var totals = {};
+    var best = "";
+    try {
+      var nodes = document.querySelectorAll("p,h1,h2,h3,h4,li,blockquote,a,span");
+      var count = Math.min(nodes.length, 400);
+      for (var i = 0; i < count; i++) {
+        var node = nodes[i];
+        if (host.contains(node)) continue;
+        var length = 0;
+        for (var child = node.firstChild; child; child = child.nextSibling) {
+          if (child.nodeType === 3) length += child.nodeValue.trim().length;
+        }
+        if (!length) continue;
+        var family = getComputedStyle(node).fontFamily;
+        if (!family) continue;
+        totals[family] = (totals[family] || 0) + length;
+        if (!best || totals[family] > totals[best]) best = family;
+      }
+    } catch (error) {
+      return "";
+    }
+    return best;
+  }
+
   function shell(host, options) {
     var root = host.shadowRoot || host.attachShadow({ mode: "open" });
     while (root.firstChild) root.removeChild(root.firstChild);
@@ -81,6 +108,8 @@
       wrap.style.setProperty("--a", options.accent);
       wrap.style.setProperty("--on-a", textOn(options.accent));
     }
+    var font = pageFont(host);
+    if (font) wrap.style.fontFamily = font;
     var radius = Number(options.radius);
     if (options.radius !== "" && options.radius != null && isFinite(radius)) {
       wrap.style.setProperty("--r", Math.max(0, Math.min(28, radius)) + "px");

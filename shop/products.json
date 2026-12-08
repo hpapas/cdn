@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08T11:22:11.849Z",
+  "updated": "2026-12-08T11:35:58.981Z",
   "categories": [
     "Skincare",
     "Amazon Favourites",
@@ -15,7 +15,7 @@
       "shop": "ASOS",
       "category": "Skincare",
       "url": "https://go.shopmy.us/p-116813450",
-      "image": "",
+      "image": "https://images.asos-media.com/products/elf-skin-youth-boosting-advanced-night-retinoid-serum/204912882-1-nocolour",
       "created": "2026-12-07"
     },
     {
@@ -25,7 +25,7 @@
       "shop": "e.l.f. Cosmetics",
       "category": "Skincare",
       "url": "https://go.shopmy.us/p-116812739",
-      "image": "https://www.elfcosmetics.com.au/cdn/shop/files/83478_OpenA_0553_V4_R_1_1200x1200.png?v=1741928488",
+      "image": "https://static.shopmy.us/pins/zoom-116812739-1796610379339-83478_OpenA_0553_V4_R_1.png",
       "created": "2026-12-07"
     },
     {
@@ -35,7 +35,7 @@
       "shop": "Amazon",
       "category": "Skincare",
       "url": "https://go.shopmy.us/p-116811760",
-      "image": "",
+      "image": "https://static.shopmy.us/uploads/0478a325-05ad-4a0a-bc5f-bb6c46f19bc3_61vWUd7vgHL._AC_SL1500_.jpg",
       "created": "2026-12-07"
     },
     {
@@ -45,7 +45,7 @@
       "shop": "Chemist Warehouse AU",
       "category": "Skincare",
       "url": "https://go.shopmy.us/p-116514092",
-      "image": "https://static.chemistwarehouse.com.au/ams/media/pi/89143/2DF_800.jpg",
+      "image": "https://static.shopmy.us/pins/zoom-116514092-1796555815925-2DF_800.jpg",
       "created": "2026-12-06"
     },
     {
@@ -55,7 +55,7 @@
       "shop": "Amazon",
       "category": "Amazon Favourites",
       "url": "https://go.shopmy.us/p-109051543",
-      "image": "",
+      "image": "https://static.shopmy.us/pins/zoom-29890103-1762349214872-618CgILroHL._AC_UF894%2C1000_QL80_.jpg",
       "created": "2026-11-22"
     },
     {
@@ -65,7 +65,7 @@
       "shop": "Amazon",
       "category": "Amazon Favourites",
       "url": "https://go.shopmy.us/p-109051325",
-      "image": "",
+      "image": "https://static.shopmy.us/uploads/13943a96-48b3-4980-9560-8ac15f22d410_71ZZn7V7wL._AC_SL1500_.jpg",
       "created": "2026-11-22"
     },
     {
@@ -75,7 +75,7 @@
       "shop": "Priceline Pharmacy",
       "category": "Skincare",
       "url": "https://go.shopmy.us/p-107647966",
-      "image": "",
+      "image": "https://static.shopmy.us/uploads/9dc620f5-70e9-4fe4-8d80-080f51a41a28_515Wx515H-98054.jpg",
       "created": "2026-11-19"
     },
     {
@@ -85,7 +85,7 @@
       "shop": "Oakcha",
       "category": "Fragrances",
       "url": "https://go.shopmy.us/p-104415991",
-      "image": "https://www.oakcha.com/cdn/shop/files/OAKCHA_SWEVEN_PDP_MAIN_WHITE_1x1_v1.jpg?v=1793481650",
+      "image": "https://static.shopmy.us/pins/zoom-104415991-1794485700960-50ML-SWEVEN2.jpg",
       "created": "2026-11-12"
     },
     {
@@ -95,7 +95,7 @@
       "shop": "Priceline Pharmacy",
       "category": "Skincare",
       "url": "https://go.shopmy.us/p-104414293",
-      "image": "https://api.priceline.com.au/medias/515Wx515H-93740.jpg?context=bWFzdGVyfGltYWdlc3w5ODUzMHxpbWFnZS9qcGVnfGFEazFMMmd3TVM4eU56STVNVGd5TVRnMk56QXpPQzgxTVRWWGVEVXhOVWhmT1RNM05EQXVhbkJufDIxNWYzZTg1MzI5YTAyZWZmMDFiY2I3MjNiNGFiZGJmZGE0Yzg0ZTdkZWEyYjU3ZmEzZjEwN2JjMzE1ZjY3NWY",
+      "image": "https://static.shopmy.us/uploads/6cdc6c42-4e66-4c8b-bde4-1df09319f8de_515Wx515H-93740.jpg",
       "created": "2026-11-12"
     },
     {
@@ -105,7 +105,7 @@
       "shop": "Priceline Pharmacy",
       "category": "Skincare",
       "url": "https://go.shopmy.us/p-100874160",
-      "image": "",
+      "image": "https://static.shopmy.us/pins/pin-100874160-1793791011297-450.jpg",
       "created": "2026-11-04"
     },
     {
@@ -115,7 +115,7 @@
       "shop": "Priceline Pharmacy",
       "category": "Skincare",
       "url": "https://go.shopmy.us/p-100013803",
-      "image": "https://api.priceline.com.au/medias/515Wx515H-197891.jpg?context=bWFzdGVyfGltYWdlc3wzNDg1M3xpbWFnZS9qcGVnfGFHWTVMMmcxT1M4eE5qTXdPREkzT1RFME9EVTNOQzgxTVRWWGVEVXhOVWhmTVRrM09Ea3hMbXB3Wnd8NmEyYTVkNjZlOWU3YjM1NTUwMjM0ODE3ZjAxMWY4MDFhZjhjMjgwOGEyODM4YWJmYTkzOTZmZjJlNWQxNGU0ZA",
+      "image": "https://static.shopmy.us/pins/zoom-13811738-1740814257059-515Wx515H-197891.jpg",
       "created": "2026-11-02"
     },
     {
@@ -125,7 +125,7 @@
       "shop": "Target",
       "category": "Skincare",
       "url": "https://go.shopmy.us/p-100013509",
-      "image": "https://assets.target.com.au/m/cdbf29b8b67d9a59/webimage-43481736-1.png",
+      "image": "https://static.shopmy.us/pins/zoom-100013509-1793619844577-webimage-43481736-1.png",
       "created": "2026-11-02"
     },
     {
@@ -135,7 +135,7 @@
       "shop": "Atomica",
       "category": "Skincare",
       "url": "https://go.shopmy.us/p-100012869",
-      "image": "https://api.shopatomica.com.au//medias/169415-252x252.jpg?context=bWFzdGVyfDI1MngyNTJ8MTkzODZ8aW1hZ2UvanBlZ3xhRE0yTDJobVlpOHlOekE0TmpBMU5UTTBNakV4TUM4eE5qazBNVFV0TWpVeWVESTFNaTVxY0djfDU1MDcyNzc5ZWEzYmI4YTVmYjE4MzEzMTlmYjUxMzA5MGM5NDZjYzRhYWFkMDE2OTcwOWZmODUyYjA1YzMwNTU",
+      "image": "https://static.shopmy.us/pins/zoom-100012869-1793619475785-169415-252x252.jpg",
       "created": "2026-11-02"
     },
     {
@@ -145,7 +145,7 @@
       "shop": "Sephora Australia",
       "category": "Skincare",
       "url": "https://go.shopmy.us/p-100012666",
-      "image": "",
+      "image": "https://static.shopmy.us/uploads/e7203c20-166d-4144-b6cc-3b77a652d24b_EA95AB28-AB9D-4350-8C07-B2B4571922ED.jpg",
       "created": "2026-11-02"
     },
     {
@@ -155,7 +155,7 @@
       "shop": "MECCA",
       "category": "Skincare",
       "url": "https://go.shopmy.us/p-100012293",
-      "image": "https://contenthub-delivery.mecca.com/api/public/content/I-049321-I-049321-M1-FrankBody-RetinolRewindSerum-gQVDjMKe4kep0WDXKelZUg.jpg",
+      "image": "https://static.shopmy.us/pins/zoom-100012293-1793619186173-I-049321-I-049321-M1-FrankBody-RetinolRewindSerum-gQVDjMKe4kep0WDXKelZUg.jpg",
       "created": "2026-11-02"
     },
     {
@@ -165,7 +165,7 @@
       "shop": "Priceline Pharmacy",
       "category": "Skincare",
       "url": "https://go.shopmy.us/p-100011945",
-      "image": "https://api.priceline.com.au/medias/515Wx515H-95290.jpg?context=bWFzdGVyfGltYWdlc3wzMTYzMXxpbWFnZS9qcGVnfGFHWTNMMmcwWWk4eU5qazBPVGd3TVRFeE5UWTNPQzgxTVRWWGVEVXhOVWhmT1RVeU9UQXVhbkJufGI3MTE0ZjQ2ZWE2MTE2NGQ0NGI3MDUwNzJhNmJlMjRjZjg5ZTM0ZWU5MTMyM2JlNzc5MDc5MGYxYTMxZjk5OWU",
+      "image": "https://static.shopmy.us/uploads/c912a158-3439-4f53-b7b0-c59385cc0841_515Wx515H-95290.jpg",
       "created": "2026-11-02"
     },
     {
@@ -175,7 +175,7 @@
       "shop": "Atomica",
       "category": "Skincare",
       "url": "https://go.shopmy.us/p-100011680",
-      "image": "https://api.shopatomica.com.au//medias/169409-252x252.jpg?context=bWFzdGVyfDI1MngyNTJ8MzIyMDB8aW1hZ2UvanBlZ3xhREJsTDJoaFlTOHlOekE0TmpBek9EVTVOelkyTWk4eE5qazBNRGt0TWpVeWVESTFNaTVxY0djfGRlMTk4ZmRmMjBlODRjMmQ5ZmNhZTNiNWY3Nzk3NjNlMjI5ZWE5ZmE4YjcxMzQ5ZGUyYTZhOTExMGI3YWI2YzY",
+      "image": "https://static.shopmy.us/pins/zoom-100011680-1793618819428-169409-252x252.jpg",
       "created": "2026-11-02"
     },
     {
@@ -185,7 +185,7 @@
       "shop": "MECCA",
       "category": "Skincare",
       "url": "https://go.shopmy.us/p-100011310",
-      "image": "https://contenthub-delivery.mecca.com/api/public/content/I-052122-I-052122-M1-Soap-Glory-TheRighteousButterBodyLotion-q6StZPsHEmpADevIUEEHg.jpg",
+      "image": "https://static.shopmy.us/uploads/pretty-prod-1753393236042",
       "created": "2026-11-02"
     },
     {
@@ -195,7 +195,7 @@
       "shop": "Chemist Warehouse AU",
       "category": "Haircare",
       "url": "https://go.shopmy.us/p-100010737",
-      "image": "https://static.chemistwarehouse.com.au/ams/media/pi/108831/2DF_800.jpg",
+      "image": "https://static.shopmy.us/pins/zoom-100010737-1793618302505-2DF_800.jpg",
       "created": "2026-11-02"
     },
     {
@@ -205,7 +205,7 @@
       "shop": "Amazon",
       "category": "Haircare",
       "url": "https://go.shopmy.us/p-76031103",
-      "image": "",
+      "image": "https://static.shopmy.us/uploads/1ef012a2-0909-4b22-ab43-2a0ea1f06f96_610TT0prduL._AC_SL1500_.jpg",
       "created": "2026-08-01"
     },
     {
@@ -215,7 +215,7 @@
       "shop": "MECCA",
       "category": "Fragrances",
       "url": "https://go.shopmy.us/p-75822872",
-      "image": "",
+      "image": "https://static.shopmy.us/pins/zoom-75822872-1785500753694-I-031222-I-031222-M1-D.S.-DURGA-CorianderEDP-00Mj7HGC7k6qsntS7tISA.jpg",
       "created": "2026-07-31"
     },
     {
@@ -225,7 +225,7 @@
       "shop": "Fenty Beauty",
       "category": "Fragrances",
       "url": "https://go.shopmy.us/p-75822674",
-      "image": "https://fentybeauty.com/cdn/shop/files/2021_03_Fenty_Bottle_20052_02_OnWhite_FINAL_72dpi_1200x1500_1.jpg?v=1762198688&width=1200",
+      "image": "https://static.shopmy.us/uploads/pretty-prod-1769702969514",
       "created": "2026-07-31"
     },
     {
@@ -235,7 +235,7 @@
       "shop": "KAYALI",
       "category": "Fragrances",
       "url": "https://go.shopmy.us/p-75822626",
-      "image": "https://kayali.com/cdn/shop/files/Vanilla_28_100_f1e9b3e5-6558-4559-8f44-89f1dee984ea.png?v=1789041787&width=1024",
+      "image": "https://static.shopmy.us/pins/zoom-75822626-1785500595497-Vanilla_28_100.png",
       "created": "2026-07-31"
     },
     {
@@ -245,7 +245,7 @@
       "shop": "MECCA",
       "category": "Fragrances",
       "url": "https://go.shopmy.us/p-75822586",
-      "image": "https://contenthub-delivery.mecca.com/api/public/content/I-066415-I-066415-M1-EditionsDeParfumsByFredericMalle-AcneStudiosParFredericMalle-9DbVWQJbTGG6tK2hcI7c1w.jpg",
+      "image": "https://static.shopmy.us/pins/zoom-75822586-1785500573679-I-066415-I-066415-M1-EditionsDeParfumsByFredericMalle-AcneStudiosParFredericMalle-9DbVWQJbTGG6tK2hcI7c1w.jpg",
       "created": "2026-07-31"
     },
     {
@@ -255,7 +255,7 @@
       "shop": "MECCA",
       "category": "Fragrances",
       "url": "https://go.shopmy.us/p-75822530",
-      "image": "https://contenthub-delivery.mecca.com/api/public/content/I-056436-I-019968-M1-BYREDO-MojaveGhostEDP-gS9tXjJRkut2QEWgEknGA.jpg",
+      "image": "https://static.shopmy.us/pins/zoom-75822530-1785500538386-I-056436-I-019968-M1-BYREDO-MojaveGhostEDP-gS9tXjJRkut2QEWgEknGA.jpg",
       "created": "2026-07-31"
     },
     {
@@ -265,7 +265,7 @@
       "shop": "MECCA",
       "category": "Fragrances",
       "url": "https://go.shopmy.us/p-75822494",
-      "image": "https://contenthub-delivery.mecca.com/api/public/content/I-079077-I-079077-M1-Phlur-VanillaSkinEDP50ml-NJQSZm4LQ7OEZylPDTC2qQ.jpg",
+      "image": "https://static.shopmy.us/pins/zoom-75822494-1785500516344-I-079077-I-079077-M1-Phlur-VanillaSkinEDP50ml-NJQSZm4LQ7OEZylPDTC2qQ.jpg",
       "created": "2026-07-31"
     },
     {
@@ -275,7 +275,7 @@
       "shop": "MECCA",
       "category": "Fragrances",
       "url": "https://go.shopmy.us/p-75822440",
-      "image": "https://contenthub-delivery.mecca.com/api/public/content/I-082535-I-082535-M1-Glossier-GlossierYouSoie-j9dbxQ8qS4OG4W1yqrxLQg.jpg",
+      "image": "https://static.shopmy.us/pins/zoom-75822440-1785500492138-I-082535-I-082535-M1-Glossier-GlossierYouSoie-j9dbxQ8qS4OG4W1yqrxLQg.jpg",
       "created": "2026-07-31"
     },
     {
@@ -285,7 +285,7 @@
       "shop": "Adore Beauty",
       "category": "Haircare",
       "url": "https://go.shopmy.us/p-75821803",
-      "image": "",
+      "image": "https://static.shopmy.us/pins/zoom-75821803-1785500128021-I-071797-I-071797-M1-Kerastase-GenesisHommeClay-xtRVB7BcQGyNXEXcNQaMBQ.jpg",
       "created": "2026-07-31"
     },
     {
@@ -295,7 +295,7 @@
       "shop": "Adore Beauty",
       "category": "Haircare",
       "url": "https://go.shopmy.us/p-75821094",
-      "image": "",
+      "image": "https://www.adorebeauty.com.au/pim_media/000/396/922/darvoe_curl_balm_1024.png?1635298286",
       "created": "2026-07-31"
     }
   ],
