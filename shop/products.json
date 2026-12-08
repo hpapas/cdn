@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08T12:00:02.221Z",
+  "updated": "2026-12-08T12:26:43.534Z",
   "categories": [
     "Amazon Favourites",
     "Skincare",
@@ -8,46 +8,6 @@
     "Haircare"
   ],
   "products": [
-    {
-      "id": "p-116813450",
-      "title": "e.l.f. SKIN Youth Boosting Advanced Night Retinoid Serum",
-      "brand": "e.l.f.",
-      "shop": "ASOS",
-      "category": "Skincare",
-      "url": "https://go.shopmy.us/p-116813450",
-      "image": "https://images.asos-media.com/products/elf-skin-youth-boosting-advanced-night-retinoid-serum/204912882-1-nocolour",
-      "created": "2026-12-07"
-    },
-    {
-      "id": "p-116812739",
-      "title": "e.l.f. Lip Exfoliator",
-      "brand": "e.l.f.",
-      "shop": "e.l.f. Cosmetics",
-      "category": "Skincare",
-      "url": "https://go.shopmy.us/p-116812739",
-      "image": "https://static.shopmy.us/pins/zoom-116812739-1796610379339-83478_OpenA_0553_V4_R_1.png",
-      "created": "2026-12-07"
-    },
-    {
-      "id": "p-116811760",
-      "title": "e.l.f. SKIN Pimple Patches",
-      "brand": "e.l.f.",
-      "shop": "Amazon",
-      "category": "Skincare",
-      "url": "https://go.shopmy.us/p-116811760",
-      "image": "https://static.shopmy.us/uploads/0478a325-05ad-4a0a-bc5f-bb6c46f19bc3_61vWUd7vgHL._AC_SL1500_.jpg",
-      "created": "2026-12-07"
-    },
-    {
-      "id": "p-116514092",
-      "title": "La Roche-Posay Anthelios ULTRA SPF50+ Face Sunscreen For Dry Skin",
-      "brand": "La Roche-Posay",
-      "shop": "Chemist Warehouse AU",
-      "category": "Skincare",
-      "url": "https://go.shopmy.us/p-116514092",
-      "image": "https://static.shopmy.us/pins/zoom-116514092-1796555815925-2DF_800.jpg",
-      "created": "2026-12-06"
-    },
     {
       "id": "p-109051543",
       "title": "Tough On Mini Portable Charger with Built-in USB-C Connector 5000mAh",
@@ -69,36 +29,6 @@
       "created": "2026-11-22"
     },
     {
-      "id": "p-107647966",
-      "title": "e.l.f. Glow Reviver Lip Oil Stick Rose Latte",
-      "brand": "e.l.f.",
-      "shop": "Priceline Pharmacy",
-      "category": "Skincare",
-      "url": "https://go.shopmy.us/p-107647966",
-      "image": "https://static.shopmy.us/uploads/9dc620f5-70e9-4fe4-8d80-080f51a41a28_515Wx515H-98054.jpg",
-      "created": "2026-11-19"
-    },
-    {
-      "id": "p-104415991",
-      "title": "Oakcha Sweven",
-      "brand": "Oakcha",
-      "shop": "Oakcha",
-      "category": "Fragrances",
-      "url": "https://go.shopmy.us/p-104415991",
-      "image": "https://static.shopmy.us/pins/zoom-104415991-1794485700960-50ML-SWEVEN2.jpg",
-      "created": "2026-11-12"
-    },
-    {
-      "id": "p-104414293",
-      "title": "Bubble Power Wave Moisturiser",
-      "brand": "Bubble",
-      "shop": "Priceline Pharmacy",
-      "category": "Skincare",
-      "url": "https://go.shopmy.us/p-104414293",
-      "image": "https://static.shopmy.us/uploads/6cdc6c42-4e66-4c8b-bde4-1df09319f8de_515Wx515H-93740.jpg",
-      "created": "2026-11-12"
-    },
-    {
       "id": "p-100874160",
       "title": "e.l.f. Glow Reviver Melting Lip Balm Vanilla Soft Serve",
       "brand": "e.l.f.",
@@ -109,53 +39,13 @@
       "created": "2026-11-04"
     },
     {
-      "id": "p-100013803",
-      "title": "Maybelline Super Lock Brow Glue",
-      "brand": "Maybelline",
-      "shop": "Priceline Pharmacy",
-      "category": "Skincare",
-      "url": "https://go.shopmy.us/p-100013803",
-      "image": "https://static.shopmy.us/pins/zoom-13811738-1740814257059-515Wx515H-197891.jpg",
-      "created": "2026-11-02"
-    },
-    {
-      "id": "p-100013509",
-      "title": "e.l.f. SKIN Bronzing Drops - Pure Gold",
-      "brand": "e.l.f.",
-      "shop": "Target",
-      "category": "Skincare",
-      "url": "https://go.shopmy.us/p-100013509",
-      "image": "https://static.shopmy.us/pins/zoom-100013509-1793619844577-webimage-43481736-1.png",
-      "created": "2026-11-02"
-    },
-    {
-      "id": "p-100012869",
-      "title": "e.l.f. SKIN Bright Icon Vitamin C + E + Ferulic Serum",
+      "id": "p-100011680",
+      "title": "e.l.f. SKIN Holy Hydration! Clean Freak Daily Cleanser",
       "brand": "e.l.f.",
       "shop": "Atomica",
       "category": "Skincare",
-      "url": "https://go.shopmy.us/p-100012869",
-      "image": "https://static.shopmy.us/pins/zoom-100012869-1793619475785-169415-252x252.jpg",
-      "created": "2026-11-02"
-    },
-    {
-      "id": "p-100012666",
-      "title": "BYOMA Hydrating Milky Toner",
-      "brand": "BYOMA",
-      "shop": "Sephora Australia",
-      "category": "Skincare",
-      "url": "https://go.shopmy.us/p-100012666",
-      "image": "https://static.shopmy.us/uploads/e7203c20-166d-4144-b6cc-3b77a652d24b_EA95AB28-AB9D-4350-8C07-B2B4571922ED.jpg",
-      "created": "2026-11-02"
-    },
-    {
-      "id": "p-100012293",
-      "title": "Frank Body Rewind Retinol Serum",
-      "brand": "Frank Body",
-      "shop": "MECCA",
-      "category": "Skincare",
-      "url": "https://go.shopmy.us/p-100012293",
-      "image": "https://static.shopmy.us/pins/zoom-100012293-1793619186173-I-049321-I-049321-M1-FrankBody-RetinolRewindSerum-gQVDjMKe4kep0WDXKelZUg.jpg",
+      "url": "https://go.shopmy.us/p-100011680",
+      "image": "https://static.shopmy.us/pins/zoom-100011680-1793618819428-169409-252x252.jpg",
       "created": "2026-11-02"
     },
     {
@@ -169,14 +59,94 @@
       "created": "2026-11-02"
     },
     {
-      "id": "p-100011680",
-      "title": "e.l.f. SKIN Holy Hydration! Clean Freak Daily Cleanser",
+      "id": "p-116813450",
+      "title": "e.l.f. SKIN Youth Boosting Advanced Night Retinoid Serum",
+      "brand": "e.l.f.",
+      "shop": "ASOS",
+      "category": "Skincare",
+      "url": "https://go.shopmy.us/p-116813450",
+      "image": "https://images.asos-media.com/products/elf-skin-youth-boosting-advanced-night-retinoid-serum/204912882-1-nocolour",
+      "created": "2026-12-07"
+    },
+    {
+      "id": "p-100012293",
+      "title": "Frank Body Rewind Retinol Serum",
+      "brand": "Frank Body",
+      "shop": "MECCA",
+      "category": "Skincare",
+      "url": "https://go.shopmy.us/p-100012293",
+      "image": "https://static.shopmy.us/pins/zoom-100012293-1793619186173-I-049321-I-049321-M1-FrankBody-RetinolRewindSerum-gQVDjMKe4kep0WDXKelZUg.jpg",
+      "created": "2026-11-02"
+    },
+    {
+      "id": "p-100012666",
+      "title": "BYOMA Hydrating Milky Toner",
+      "brand": "BYOMA",
+      "shop": "Sephora Australia",
+      "category": "Skincare",
+      "url": "https://go.shopmy.us/p-100012666",
+      "image": "https://static.shopmy.us/uploads/e7203c20-166d-4144-b6cc-3b77a652d24b_EA95AB28-AB9D-4350-8C07-B2B4571922ED.jpg",
+      "created": "2026-11-02"
+    },
+    {
+      "id": "p-100012869",
+      "title": "e.l.f. SKIN Bright Icon Vitamin C + E + Ferulic Serum",
       "brand": "e.l.f.",
       "shop": "Atomica",
       "category": "Skincare",
-      "url": "https://go.shopmy.us/p-100011680",
-      "image": "https://static.shopmy.us/pins/zoom-100011680-1793618819428-169409-252x252.jpg",
+      "url": "https://go.shopmy.us/p-100012869",
+      "image": "https://static.shopmy.us/pins/zoom-100012869-1793619475785-169415-252x252.jpg",
       "created": "2026-11-02"
+    },
+    {
+      "id": "p-104414293",
+      "title": "Bubble Power Wave Moisturiser",
+      "brand": "Bubble",
+      "shop": "Priceline Pharmacy",
+      "category": "Skincare",
+      "url": "https://go.shopmy.us/p-104414293",
+      "image": "https://static.shopmy.us/uploads/6cdc6c42-4e66-4c8b-bde4-1df09319f8de_515Wx515H-93740.jpg",
+      "created": "2026-11-12"
+    },
+    {
+      "id": "p-100013509",
+      "title": "e.l.f. SKIN Bronzing Drops - Pure Gold",
+      "brand": "e.l.f.",
+      "shop": "Target",
+      "category": "Skincare",
+      "url": "https://go.shopmy.us/p-100013509",
+      "image": "https://static.shopmy.us/pins/zoom-100013509-1793619844577-webimage-43481736-1.png",
+      "created": "2026-11-02"
+    },
+    {
+      "id": "p-116514092",
+      "title": "La Roche-Posay Anthelios ULTRA SPF50+ Face Sunscreen For Dry Skin",
+      "brand": "La Roche-Posay",
+      "shop": "Chemist Warehouse AU",
+      "category": "Skincare",
+      "url": "https://go.shopmy.us/p-116514092",
+      "image": "https://static.shopmy.us/pins/zoom-116514092-1796555815925-2DF_800.jpg",
+      "created": "2026-12-06"
+    },
+    {
+      "id": "p-100013803",
+      "title": "Maybelline Super Lock Brow Glue",
+      "brand": "Maybelline",
+      "shop": "Priceline Pharmacy",
+      "category": "Skincare",
+      "url": "https://go.shopmy.us/p-100013803",
+      "image": "https://static.shopmy.us/pins/zoom-13811738-1740814257059-515Wx515H-197891.jpg",
+      "created": "2026-11-02"
+    },
+    {
+      "id": "p-116811760",
+      "title": "e.l.f. SKIN Pimple Patches",
+      "brand": "e.l.f.",
+      "shop": "Amazon",
+      "category": "Skincare",
+      "url": "https://go.shopmy.us/p-116811760",
+      "image": "https://static.shopmy.us/uploads/0478a325-05ad-4a0a-bc5f-bb6c46f19bc3_61vWUd7vgHL._AC_SL1500_.jpg",
+      "created": "2026-12-07"
     },
     {
       "id": "p-100011310",
@@ -189,64 +159,24 @@
       "created": "2026-11-02"
     },
     {
-      "id": "p-100010737",
-      "title": "Kristin Ess Dry Finishing Working Texture Spray",
-      "brand": "Kristin Ess",
-      "shop": "Chemist Warehouse AU",
-      "category": "Haircare",
-      "url": "https://go.shopmy.us/p-100010737",
-      "image": "https://static.shopmy.us/pins/zoom-100010737-1793618302505-2DF_800.jpg",
-      "created": "2026-11-02"
+      "id": "p-116812739",
+      "title": "e.l.f. Lip Exfoliator",
+      "brand": "e.l.f.",
+      "shop": "e.l.f. Cosmetics",
+      "category": "Skincare",
+      "url": "https://go.shopmy.us/p-116812739",
+      "image": "https://static.shopmy.us/pins/zoom-116812739-1796610379339-83478_OpenA_0553_V4_R_1.png",
+      "created": "2026-12-07"
     },
     {
-      "id": "p-76031103",
-      "title": "Nioxin Professional Hair Fall Defense Serum",
-      "brand": "Nioxin",
-      "shop": "Amazon",
-      "category": "Haircare",
-      "url": "https://go.shopmy.us/p-76031103",
-      "image": "https://static.shopmy.us/uploads/1ef012a2-0909-4b22-ab43-2a0ea1f06f96_610TT0prduL._AC_SL1500_.jpg",
-      "created": "2026-08-01"
-    },
-    {
-      "id": "p-75822872",
-      "title": "D.S. & DURGA Coriander EDP",
-      "brand": "D.S. & DURGA",
-      "shop": "MECCA",
-      "category": "Fragrances",
-      "url": "https://go.shopmy.us/p-75822872",
-      "image": "https://static.shopmy.us/pins/zoom-75822872-1785500753694-I-031222-I-031222-M1-D.S.-DURGA-CorianderEDP-00Mj7HGC7k6qsntS7tISA.jpg",
-      "created": "2026-07-31"
-    },
-    {
-      "id": "p-75822674",
-      "title": "Fenty Eau de Parfum",
-      "brand": "Fenty",
-      "shop": "Fenty Beauty",
-      "category": "Fragrances",
-      "url": "https://go.shopmy.us/p-75822674",
-      "image": "https://static.shopmy.us/uploads/pretty-prod-1769702969514",
-      "created": "2026-07-31"
-    },
-    {
-      "id": "p-75822626",
-      "title": "Kayali Vanilla | 28",
-      "brand": "Kayali",
-      "shop": "KAYALI",
-      "category": "Fragrances",
-      "url": "https://go.shopmy.us/p-75822626",
-      "image": "https://static.shopmy.us/pins/zoom-75822626-1785500595497-Vanilla_28_100.png",
-      "created": "2026-07-31"
-    },
-    {
-      "id": "p-75822586",
-      "title": "Acne Studios par Frederic Malle",
-      "brand": "Acne Studios",
-      "shop": "MECCA",
-      "category": "Fragrances",
-      "url": "https://go.shopmy.us/p-75822586",
-      "image": "https://static.shopmy.us/pins/zoom-75822586-1785500573679-I-066415-I-066415-M1-EditionsDeParfumsByFredericMalle-AcneStudiosParFredericMalle-9DbVWQJbTGG6tK2hcI7c1w.jpg",
-      "created": "2026-07-31"
+      "id": "p-107647966",
+      "title": "e.l.f. Glow Reviver Lip Oil Stick Rose Latte",
+      "brand": "e.l.f.",
+      "shop": "Priceline Pharmacy",
+      "category": "Skincare",
+      "url": "https://go.shopmy.us/p-107647966",
+      "image": "https://static.shopmy.us/uploads/9dc620f5-70e9-4fe4-8d80-080f51a41a28_515Wx515H-98054.jpg",
+      "created": "2026-11-19"
     },
     {
       "id": "p-75822530",
@@ -269,6 +199,26 @@
       "created": "2026-07-31"
     },
     {
+      "id": "p-75822586",
+      "title": "Acne Studios par Frederic Malle",
+      "brand": "Acne Studios",
+      "shop": "MECCA",
+      "category": "Fragrances",
+      "url": "https://go.shopmy.us/p-75822586",
+      "image": "https://static.shopmy.us/pins/zoom-75822586-1785500573679-I-066415-I-066415-M1-EditionsDeParfumsByFredericMalle-AcneStudiosParFredericMalle-9DbVWQJbTGG6tK2hcI7c1w.jpg",
+      "created": "2026-07-31"
+    },
+    {
+      "id": "p-75822626",
+      "title": "Kayali Vanilla | 28",
+      "brand": "Kayali",
+      "shop": "KAYALI",
+      "category": "Fragrances",
+      "url": "https://go.shopmy.us/p-75822626",
+      "image": "https://static.shopmy.us/pins/zoom-75822626-1785500595497-Vanilla_28_100.png",
+      "created": "2026-07-31"
+    },
+    {
       "id": "p-75822440",
       "title": "Glossier You Soie Eau de Parfum",
       "brand": "Glossier",
@@ -276,6 +226,46 @@
       "category": "Fragrances",
       "url": "https://go.shopmy.us/p-75822440",
       "image": "https://static.shopmy.us/pins/zoom-75822440-1785500492138-I-082535-I-082535-M1-Glossier-GlossierYouSoie-j9dbxQ8qS4OG4W1yqrxLQg.jpg",
+      "created": "2026-07-31"
+    },
+    {
+      "id": "p-75822872",
+      "title": "D.S. & DURGA Coriander EDP",
+      "brand": "D.S. & DURGA",
+      "shop": "MECCA",
+      "category": "Fragrances",
+      "url": "https://go.shopmy.us/p-75822872",
+      "image": "https://static.shopmy.us/pins/zoom-75822872-1785500753694-I-031222-I-031222-M1-D.S.-DURGA-CorianderEDP-00Mj7HGC7k6qsntS7tISA.jpg",
+      "created": "2026-07-31"
+    },
+    {
+      "id": "p-75822674",
+      "title": "Fenty Eau de Parfum",
+      "brand": "Fenty",
+      "shop": "Fenty Beauty",
+      "category": "Fragrances",
+      "url": "https://go.shopmy.us/p-75822674",
+      "image": "https://static.shopmy.us/uploads/pretty-prod-1769702969514",
+      "created": "2026-07-31"
+    },
+    {
+      "id": "p-104415991",
+      "title": "Oakcha Sweven",
+      "brand": "Oakcha",
+      "shop": "Oakcha",
+      "category": "Fragrances",
+      "url": "https://go.shopmy.us/p-104415991",
+      "image": "https://static.shopmy.us/pins/zoom-104415991-1794485700960-50ML-SWEVEN2.jpg",
+      "created": "2026-11-12"
+    },
+    {
+      "id": "p-75821094",
+      "title": "Davroe CURLiCUE Curl Balm",
+      "brand": "Davroe",
+      "shop": "Adore Beauty",
+      "category": "Haircare",
+      "url": "https://go.shopmy.us/p-75821094",
+      "image": "https://www.adorebeauty.com.au/pim_media/000/396/922/darvoe_curl_balm_1024.png?1635298286",
       "created": "2026-07-31"
     },
     {
@@ -289,14 +279,24 @@
       "created": "2026-07-31"
     },
     {
-      "id": "p-75821094",
-      "title": "Davroe CURLiCUE Curl Balm",
-      "brand": "Davroe",
-      "shop": "Adore Beauty",
+      "id": "p-100010737",
+      "title": "Kristin Ess Dry Finishing Working Texture Spray",
+      "brand": "Kristin Ess",
+      "shop": "Chemist Warehouse AU",
       "category": "Haircare",
-      "url": "https://go.shopmy.us/p-75821094",
-      "image": "https://www.adorebeauty.com.au/pim_media/000/396/922/darvoe_curl_balm_1024.png?1635298286",
-      "created": "2026-07-31"
+      "url": "https://go.shopmy.us/p-100010737",
+      "image": "https://static.shopmy.us/pins/zoom-100010737-1793618302505-2DF_800.jpg",
+      "created": "2026-11-02"
+    },
+    {
+      "id": "p-76031103",
+      "title": "Nioxin Professional Hair Fall Defense Serum",
+      "brand": "Nioxin",
+      "shop": "Amazon",
+      "category": "Haircare",
+      "url": "https://go.shopmy.us/p-76031103",
+      "image": "https://static.shopmy.us/uploads/1ef012a2-0909-4b22-ab43-2a0ea1f06f96_610TT0prduL._AC_SL1500_.jpg",
+      "created": "2026-08-01"
     }
   ],
   "editor": {
