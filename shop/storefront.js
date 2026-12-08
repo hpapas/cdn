@@ -77,6 +77,13 @@
     var totals = {};
     var best = "";
     try {
+      // Text nobody styled (hidden helper text, for example) is in the browser's own
+      // default font, which is never the site's chosen one, so it does not count.
+      var probe = document.createElement("span");
+      probe.style.fontFamily = "initial";
+      document.body.appendChild(probe);
+      var unstyled = getComputedStyle(probe).fontFamily;
+      document.body.removeChild(probe);
       var nodes = document.querySelectorAll("p,h1,h2,h3,h4,li,blockquote,a,span");
       var count = Math.min(nodes.length, 400);
       for (var i = 0; i < count; i++) {
@@ -88,7 +95,7 @@
         }
         if (!length) continue;
         var family = getComputedStyle(node).fontFamily;
-        if (!family) continue;
+        if (!family || family === unstyled) continue;
         totals[family] = (totals[family] || 0) + length;
         if (!best || totals[family] > totals[best]) best = family;
       }
