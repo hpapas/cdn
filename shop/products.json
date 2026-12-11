@@ -1,33 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-08T12:26:43.534Z",
+  "updated": "2026-12-11T09:52:00.335Z",
   "categories": [
-    "Amazon Favourites",
     "Skincare",
     "Fragrances",
-    "Haircare"
+    "Amazon Favourites",
+    "Haircare",
+    "Storage"
   ],
   "products": [
-    {
-      "id": "p-109051543",
-      "title": "Tough On Mini Portable Charger with Built-in USB-C Connector 5000mAh",
-      "brand": "Tough On",
-      "shop": "Amazon",
-      "category": "Amazon Favourites",
-      "url": "https://go.shopmy.us/p-109051543",
-      "image": "https://static.shopmy.us/pins/zoom-29890103-1762349214872-618CgILroHL._AC_UF894%2C1000_QL80_.jpg",
-      "created": "2026-11-22"
-    },
-    {
-      "id": "p-109051325",
-      "title": "Boundless Audio - 50 x Premium Vinyl Outer Sleeves",
-      "brand": "Boundless Audio",
-      "shop": "Amazon",
-      "category": "Amazon Favourites",
-      "url": "https://go.shopmy.us/p-109051325",
-      "image": "https://static.shopmy.us/uploads/13943a96-48b3-4980-9560-8ac15f22d410_71ZZn7V7wL._AC_SL1500_.jpg",
-      "created": "2026-11-22"
-    },
     {
       "id": "p-100874160",
       "title": "e.l.f. Glow Reviver Melting Lip Balm Vanilla Soft Serve",
@@ -259,6 +240,26 @@
       "created": "2026-11-12"
     },
     {
+      "id": "p-109051543",
+      "title": "Tough On Mini Portable Charger with Built-in USB-C Connector 5000mAh",
+      "brand": "Tough On",
+      "shop": "Amazon",
+      "category": "Amazon Favourites",
+      "url": "https://go.shopmy.us/p-109051543",
+      "image": "https://static.shopmy.us/pins/zoom-29890103-1762349214872-618CgILroHL._AC_UF894%2C1000_QL80_.jpg",
+      "created": "2026-11-22"
+    },
+    {
+      "id": "p-109051325",
+      "title": "Boundless Audio - 50 x Premium Vinyl Outer Sleeves",
+      "brand": "Boundless Audio",
+      "shop": "Amazon",
+      "category": "Amazon Favourites",
+      "url": "https://go.shopmy.us/p-109051325",
+      "image": "https://static.shopmy.us/uploads/13943a96-48b3-4980-9560-8ac15f22d410_71ZZn7V7wL._AC_SL1500_.jpg",
+      "created": "2026-11-22"
+    },
+    {
       "id": "p-75821094",
       "title": "Davroe CURLiCUE Curl Balm",
       "brand": "Davroe",
@@ -297,15 +298,26 @@
       "url": "https://go.shopmy.us/p-76031103",
       "image": "https://static.shopmy.us/uploads/1ef012a2-0909-4b22-ab43-2a0ea1f06f96_610TT0prduL._AC_SL1500_.jpg",
       "created": "2026-08-01"
+    },
+    {
+      "id": "p-118812751",
+      "title": "Audizio Rc32 Vinyl Record Case Black",
+      "brand": "Audizio",
+      "shop": "Djcity",
+      "category": "Storage",
+      "url": "https://go.shopmy.us/p-118812751",
+      "image": "https://static.shopmy.us/pins/zoom-118812751-1796982660187-93fe2cd9-32dc-4245-9d40-9bc881c3a239.jpg",
+      "created": "2026-12-11"
     }
   ],
   "editor": {
     "hidden": [],
     "categoryLabels": {
-      "Amazon Favourites": "Amazon Favourites",
       "Skincare": "Skincare",
       "Fragrances": "Fragrances",
-      "Haircare": "Haircare"
+      "Amazon Favourites": "Amazon Favourites",
+      "Haircare": "Haircare",
+      "Storage": "Storage"
     }
   }
 }
