@@ -1,11 +1,12 @@
 {
   "version": 1,
-  "updated": "2026-12-11T09:52:00.335Z",
+  "updated": "2026-12-11T09:55:09.051Z",
   "categories": [
     "Skincare",
     "Fragrances",
-    "Amazon Favourites",
+    "Accessories",
     "Haircare",
+    "Amazon Favourites",
     "Storage"
   ],
   "products": [
@@ -240,24 +241,14 @@
       "created": "2026-11-12"
     },
     {
-      "id": "p-109051543",
-      "title": "Tough On Mini Portable Charger with Built-in USB-C Connector 5000mAh",
-      "brand": "Tough On",
-      "shop": "Amazon",
-      "category": "Amazon Favourites",
-      "url": "https://go.shopmy.us/p-109051543",
-      "image": "https://static.shopmy.us/pins/zoom-29890103-1762349214872-618CgILroHL._AC_UF894%2C1000_QL80_.jpg",
-      "created": "2026-11-22"
-    },
-    {
-      "id": "p-109051325",
-      "title": "Boundless Audio - 50 x Premium Vinyl Outer Sleeves",
-      "brand": "Boundless Audio",
-      "shop": "Amazon",
-      "category": "Amazon Favourites",
-      "url": "https://go.shopmy.us/p-109051325",
-      "image": "https://static.shopmy.us/uploads/13943a96-48b3-4980-9560-8ac15f22d410_71ZZn7V7wL._AC_SL1500_.jpg",
-      "created": "2026-11-22"
+      "id": "p-118812928",
+      "title": "Silver Analogue Watch Black Pu Strap",
+      "brand": "Silver",
+      "shop": "Harliandharpa",
+      "category": "Accessories",
+      "url": "https://go.shopmy.us/p-118812928",
+      "image": "https://static.shopmy.us/pins/zoom-118812928-1796982839134-113068_1.jpg",
+      "created": "2026-12-11"
     },
     {
       "id": "p-75821094",
@@ -300,6 +291,26 @@
       "created": "2026-08-01"
     },
     {
+      "id": "p-109051543",
+      "title": "Tough On Mini Portable Charger with Built-in USB-C Connector 5000mAh",
+      "brand": "Tough On",
+      "shop": "Amazon",
+      "category": "Amazon Favourites",
+      "url": "https://go.shopmy.us/p-109051543",
+      "image": "https://static.shopmy.us/pins/zoom-29890103-1762349214872-618CgILroHL._AC_UF894%2C1000_QL80_.jpg",
+      "created": "2026-11-22"
+    },
+    {
+      "id": "p-109051325",
+      "title": "Boundless Audio - 50 x Premium Vinyl Outer Sleeves",
+      "brand": "Boundless Audio",
+      "shop": "Amazon",
+      "category": "Amazon Favourites",
+      "url": "https://go.shopmy.us/p-109051325",
+      "image": "https://static.shopmy.us/uploads/13943a96-48b3-4980-9560-8ac15f22d410_71ZZn7V7wL._AC_SL1500_.jpg",
+      "created": "2026-11-22"
+    },
+    {
       "id": "p-118812751",
       "title": "Audizio Rc32 Vinyl Record Case Black",
       "brand": "Audizio",
@@ -315,8 +326,9 @@
     "categoryLabels": {
       "Skincare": "Skincare",
       "Fragrances": "Fragrances",
-      "Amazon Favourites": "Amazon Favourites",
+      "Accessories": "Accessories",
       "Haircare": "Haircare",
+      "Amazon Favourites": "Amazon Favourites",
       "Storage": "Storage"
     }
   }
